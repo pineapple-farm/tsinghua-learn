@@ -33,3 +33,7 @@ python scripts/todos_api.py
 ## 许可
 
 MIT
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/tomuiv/tsinghua-learn.svg)](https://skill-history.com/tomuiv/tsinghua-learn)
